@@ -53,4 +53,9 @@ If you placed the folder exactly at `C:\xampp\htdocs\website\Hobo Ad Space Websi
 - **Buyers:** Can browse available ad spaces and book them.
 - **Admin:** Can manage users, ad spaces, and bookings.
 
+## Screenshots
+
+### Home Page
+![HOBO Ad Space Marketplace Home](screenshots/home.png)
+
 Enjoy using the Hobo Ad Space Website!
