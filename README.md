@@ -1,5 +1,7 @@
 # Hobo Ad Space Website
 
+![HOBO Ad Space Marketplace Home](screenshots/home.png)
+
 This is a PHP/MySQL-based web application for managing ad space bookings, where users can register as buyers or sellers.
 
 ## Tech Stack
@@ -52,10 +54,5 @@ If you placed the folder exactly at `C:\xampp\htdocs\website\Hobo Ad Space Websi
 - **Sellers:** Can add, edit, and manage ad spaces (billboards, airport, railway).
 - **Buyers:** Can browse available ad spaces and book them.
 - **Admin:** Can manage users, ad spaces, and bookings.
-
-## Screenshots
-
-### Home Page
-![HOBO Ad Space Marketplace Home](screenshots/home.png)
 
 Enjoy using the Hobo Ad Space Website!
